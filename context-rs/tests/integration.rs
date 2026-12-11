@@ -1,4 +1,4 @@
-use context_rs::{ContextSplitter, SplitterConfig};
+use llm_window::{ContextSplitter, SplitterConfig};
 use std::fs;
 use tempfile::TempDir;
 

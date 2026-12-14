@@ -13,7 +13,7 @@ readme = "../../README.md"
 [dependencies]
 tiktoken-rs = "0.12"
 ignore = "0.4"
-walkdir = "2"
+walkdir = "3"
 serde = { version = "1", features = ["derive"] }
 thiserror = "2"
 

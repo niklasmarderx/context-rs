@@ -19,8 +19,11 @@ Split a codebase into LLM-friendly context windows — respecting `.gitignore`, 
 
 ```toml
 [dependencies]
-context-rs = "0.1"
+context-rs = { git = "https://github.com/niklasmarderx/context-rs" }
 ```
+
+> Not on crates.io yet — the name `context-rs` there belongs to an unrelated crate,
+> so install from git for now.
 
 ```rust
 use context_rs::{ContextSplitter, SplitterConfig};
